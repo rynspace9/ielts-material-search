@@ -25,4 +25,4 @@
 
 ## 项目方案
 
-[雅思备课素材智能检索项目方案 V2](https://chatgpt.com/library?file_id=libfile_06f21a88eca08191b110882006feee71&account_id=personal)
+[雅思备课素材智能检索项目方案 V2](docs/project-plan-v2.md)
